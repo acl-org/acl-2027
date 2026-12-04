@@ -78,8 +78,8 @@ sidebar:
 
 {% include committee-member.html
    name="Zhongyu Wei"
-   picture="/assets/images/committee/name_surname.jpg"
-   site=null
+   picture="/assets/images/committee/zhongyu_wei.jpg"
+   site="https://www.fudan-disc.com/people/zywei"
    institution="Fudan University"
    email = "zywei@fudan.edu.cn"
 %}
@@ -176,8 +176,8 @@ sidebar:
 
 {% include committee-member.html
    name="Emily Allaway"
-   picture="/assets/images/committee/name_surname.jpg"
-   site=null
+   picture="/assets/images/committee/emily_allaway.jpg"
+   site="https://emilyallaway.github.io/"
    institution="University of Edinburgh"
    email = "emily.allaway@ed.ac.uk"
 %}
@@ -220,7 +220,7 @@ sidebar:
 
 {% include committee-member.html
    name="Taro Watanabe"
-   picture="/assets/images/committee/name_surname.jpg"
+   picture="/assets/images/committee/taro_watanabe.jpg"
    site="https://sites.google.com/site/tarowtnb/"
    institution="NAIST"
    email = "taro@is.naist.jp"
@@ -246,7 +246,7 @@ sidebar:
 
 {% include committee-member.html
    name="Dimitar Shterionov"
-   picture="/assets/images/committee/name_surname.jpg"
+   picture="/assets/images/committee/dimitar_shterionov.jpg"
    site=null
    institution="Tilburg University"
    email = "d.shterionov@tilburguniversity.edu"
@@ -272,8 +272,8 @@ sidebar:
 
 {% include committee-member.html
    name="Dušan Variš"
-   picture="/assets/images/committee/name_surname.jpg"
-   site=null
+   picture="/assets/images/committee/dusan_varis.jpg"
+   site="https://ufal.mff.cuni.cz/dusan-varis"
    institution="Charles University"
    email = "varis@ufal.mff.cuni.cz"
 %}
@@ -432,7 +432,7 @@ sidebar:
 
 {% include committee-member.html
    name="Youmi Ma"
-   picture="/assets/images/committee/name_surname.jpg"
+   picture="/assets/images/committee/youmi_ma.jpg"
    site=null
    institution="Institute of Science Tokyo"
    email = "ma.y@comp.isct.ac.jp"
