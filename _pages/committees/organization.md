@@ -456,6 +456,48 @@ sidebar:
    email = "pintery@bgu.ac.il"
 %}
 
+<h2>Handling ARR Editors in Chief</h2>
+
+{% include committee-member.html
+   name="Tanmoy Chakraborty"
+   picture="/assets/images/committee/tanmoy_chakraborty.jpg"
+   site="https://tanmoychak.com/"
+   institution="IIT Delhi"
+   email = null
+%}
+
+{% include committee-member.html
+   name="Sarvnaz Karimi"
+   picture="/assets/images/committee/sarvnaz_karimi.jpg"
+   site="https://www.linkedin.com/in/sarvnaz-karimi-64ab491/?originalSubdomain=au"
+   institution="Monash University and CSIRO"
+   email = null
+%}
+
+{% include committee-member.html
+   name="Margot Mieskes"
+   picture="/assets/images/committee/margot_mieskes.jpg"
+   site="https://scholar.google.de/citations?user=NSHuWowAAAAJ&hl=de"
+   institution="University of Applied Sciences, Darmstadt"
+   email = null
+%}
+
+{% include committee-member.html
+   name="Giovanni Da San Martino"
+   picture="/assets/images/committee/giovanni_da_san_martino.jpg"
+   site="http://www.joedsm.altervista.org/"
+   institution="University of Padova"
+   email = null
+%}
+
+{% include committee-member.html
+   name="Xiaodan Zhu"
+   picture="/assets/images/committee/xiaodan_zhu.jpg"
+   site="https://www.xiaodanzhu.com/"
+   institution="Queen's University"
+   email = null
+%}
+
 <h2>Conflict Chair</h2>
 
 {% include committee-member.html
