@@ -32,9 +32,13 @@ The 65th Annual Meeting of the Association for Computational Linguistics (ACL 20
 ## Important Dates
 
 ARR submission deadline | January 4, 2027
-Commitment deadline | TBA
-Notification of acceptance | TBA
-Camera-ready deadline | TBA
+Reviewer registration deadline   |   January 6, 2027
+Author response period   |   February 14-18, 2027
+ARR reviews & meta-reviews available   |   March 9, 2027
+Commitment deadline | March 15, 2027
+Notification of acceptance | May 7, 2027
+Withdrawal deadline   |   May 21, 2027
+Camera-ready deadline | May 21, 2027
 Tutorials | August 17, 2027
 Workshops | August 18–19, 2027
 Main Conference | August 20–22, 2027
