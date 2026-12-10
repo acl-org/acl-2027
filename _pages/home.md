@@ -19,6 +19,7 @@ The 65th Annual Meeting of the Association for Computational Linguistics (ACL 20
 .news-table { font-size: .9em; table-layout: fixed; }
 .news-table tr td:nth-child(1) { font-weight: bold; width: 10em; }
 </style>
+| December 10, 2026 | The second [call for main conference papers](calls/main/) is published.
 | December 4, 2026 | The list of [ACL workshops](program/workshops/) is out.
 | September 29, 2026 | The first [call for main conference papers](calls/main/) is published.
 | July 3, 2026 | The official ACL 2027 website is launched.
